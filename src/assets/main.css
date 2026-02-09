@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+    --color-stone-950: #0c0a09;
+    --color-emerald-400: #34d399;
+    --color-emerald-500: #10b981;
+    --color-emerald-600: #059669;
+}
+
+/* Base styles to ensure full-bleed video and dark theme */
+:root {
+    background-color: #0c0a09;
+    color: #f5f5f4;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Hide scrollbars for the Animal Category Slider */
+@utility no-scrollbar {
+    ::-webkit-scrollbar {
+        display: none;
+    }
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
